@@ -1,0 +1,28 @@
+# Operating System fayllari
+.DS_Store
+Thumbs.db
+
+# Log fayllar
+*.log
+logs/
+
+# Maxfiy ma'lumotlar
+.env
+.env.local
+secrets/
+
+# Vaqtinchalik fayllar
+*.tmp
+*.temp
+temp/
+
+# Editor fayllari
+.vscode/
+.idea/
+*.swp
+
+# Build fayllari
+dist/
+build/
+*.exe
+*.dll
