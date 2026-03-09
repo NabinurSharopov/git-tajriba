@@ -7,3 +7,5 @@ Bu loyiha Gitni o'rganish uchun yaratilgan.
 - ✅ git commit - O'zgarishlarni saqlash
 - ✅ git status - Holatni tekshirish
 - ✅ git log - Tarixni ko'rish
+Stashni o'rganyapman
+Diff ni o'rganyapman
